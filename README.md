@@ -92,10 +92,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Sri-Hasini/Leethub/tree/master/0002-add-two-numbers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sri-Hasini/Leethub/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sri-Hasini/Leethub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sri-Hasini/Leethub/tree/master/1385-find-the-distance-value-between-two-arrays) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Sri-Hasini/Leethub/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Sri-Hasini/Leethub/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
